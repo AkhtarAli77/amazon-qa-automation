@@ -1,0 +1,1 @@
+# Khali rakhna hai — bas file exist honi chahiye
